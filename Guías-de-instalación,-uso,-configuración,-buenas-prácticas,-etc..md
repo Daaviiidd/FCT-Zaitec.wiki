@@ -27,7 +27,7 @@ Haz pruebas con proyectos propios si no tienes experiencia y luego atrevete con 
 
 ¿Cómo empezar?
 En terminal:
-git clone enlace-del-repositorio
+git clone https://github.com/Daaviiidd/FCT-Zaitec.git
 Comando de actualización de dependencias al clonar tu proyecto: flutter pub get
 Ejecutar app: flutter run
 
