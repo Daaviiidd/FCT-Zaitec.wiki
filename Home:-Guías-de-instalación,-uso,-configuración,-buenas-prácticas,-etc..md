@@ -4,11 +4,9 @@ Documento del proyecto → Guías de instalación, uso, configuración, buenas p
 
 Pide tu acceso y credenciales.
 Crea una rama nueva para hacer tu trabajo asignado.
-No cambies nada del proyecto principal directamente.
+VErifica siempre en qué rama estás, además desde qué ruta la haces y o la subes.
 No hagas cambios en la configuración del proyecto.
-No reescribas el trabajo de otro compañero.
-Sé amable, puntual.
-Respeta la seguridad el proyecto.
+Respeta la seguridad del proyecto.
 Si no sabes pregunta, siempre pregunta.
 Ninguna pregunta es tonta.
 Hasz las pruebas pertinentes antes de subir nada.
